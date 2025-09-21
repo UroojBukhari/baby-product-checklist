@@ -1,43 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta
-      name="description"
-      content="Web site created using create-react-app"
-    />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
 
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>React App</title>
-  </head>
-  <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
-    <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
+<head>
+  <meta charset="utf-8" />
+  <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#ffb6c1" />
+  <meta name="description" content="🌸✨ Welcome to the cutest React app ever – Prices in PKR 🩷" />
 
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
+  <!-- Title -->
+  <title>🌸💖 My Mini React App 🌈✨</title>
 
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
-  </body>
+  <!-- Cute Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600&family=Pacifico&display=swap"
+    rel="stylesheet" />
+
+  <!-- SEO -->
+  <meta name="keywords" content="kawaii, cute, pastel, PKR, shop, pink, rupees, fun, hearts" />
+  <meta name="author" content="Your Name" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="🌸💖 My Mini React App 🌈✨" />
+  <meta property="og:description" content="A pastel dream app with PKR prices and kawaii vibes 🩷" />
+  <meta property="og:image" content="%PUBLIC_URL%/kawaii-preview.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_PK" />
+
+  <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+  <!-- ✨ Ultra Cute Style -->
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Baloo 2', cursive;
+      background: #fff0f5;
+      background-image: radial-gradient(#ffd6e8 2px, transparent 3px);
+      background-size: 30px 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+
+    #root {
+      width: 100%;
+    }
+
+    /* Floating Hearts Animation */
+    .hearts {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: -1;
+    }
+
+    .heart {
+      position: absolute;
+      color: #ff69b4;
+      font-size: 1.5rem;
+      animation: floatHearts 6s linear infinite;
+      opacity: 0.7;
+    }
+
+    @keyframes floatHearts {
+      0% {
+        transform: translateY(100vh) scale(0.5);
+        opacity: 0;
+      }
+
+      50% {
+        opacity: 1;
+      }
+
+      100% {
+        transform: translateY(-10vh) scale(1);
+        opacity: 0;
+      }
+    }
+
+    .loading-message {
+      text-align: center;
+      font-family: 'Pacifico', cursive;
+      font-size: 1.8rem;
+      color: #ff69b4;
+      animation: bounce 1.5s infinite;
+    }
+
+    @keyframes bounce {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-8px);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <noscript>You need to enable JavaScript to run this app. 💖</noscript>
+
+  <!-- Floating Hearts for Kawaii Vibe -->
+  <div class="hearts">
+    <div class="heart" style="left:10%; animation-delay:0s;">💖</div>
+    <div class="heart" style="left:25%; animation-delay:1s;">🌸</div>
+    <div class="heart" style="left:40%; animation-delay:2s;">💗</div>
+    <div class="heart" style="left:60%; animation-delay:1.5s;">🌷</div>
+    <div class="heart" style="left:75%; animation-delay:0.5s;">💓</div>
+    <div class="heart" style="left:90%; animation-delay:2.5s;">✨</div>
+  </div>
+
+  <div id="root">
+    <div class="loading-message">🌸 Loading Your Mini World... 💖</div>
+  </div>
+</body>
+
 </html>
